@@ -33,7 +33,7 @@ import sys
 from pathlib import Path
 
 SERVER_NAME = "paara-connector-audit"
-SERVER_VERSION = "1.2.2"  # matches PAARA Connector Audit Kit v1.2.2
+SERVER_VERSION = "1.2.3"  # matches PAARA Connector Audit Kit v1.2.3
 DEFAULT_PROTOCOL = "2025-03-26"
 HERE = Path(__file__).resolve().parent
 DATASET_CSV = HERE / "data" / "coding-sheet.csv"

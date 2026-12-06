@@ -6,4 +6,4 @@ The server module is ``paara_connector_audit.server`` (the kit's
 no dependencies beyond the Python 3.9+ standard library.
 """
 
-__version__ = "1.2.2"
+__version__ = "1.2.3"

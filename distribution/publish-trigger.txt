@@ -1,2 +1,2 @@
 Release trigger. Change this file (with the version bumped in the relevant pyproject) to re-run the PyPI publish workflow.
-2026-12-06: paara-scanner 0.1.1 (ship bundled dataset in wheel; full metadata). paara-connector-audit 1.2.2 already published, skipped as existing.
+2026-12-06: paara-connector-audit 1.2.3 (adds mcp-name ownership line for the Official MCP Registry). paara-scanner 0.1.1 already published, skipped as existing.

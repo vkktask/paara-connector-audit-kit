@@ -1,5 +1,7 @@
 # PAARA Connector Audit — MCP Server
 
+mcp-name: io.github.vkktask/paara-connector-audit
+
 A dependency-free (Python 3.9+ standard library only) MCP server that
 exposes the **PAARA seven-factor connector scoring rule** and the
 published **13-connector audit** as tools any MCP client can call.
