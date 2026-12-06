@@ -1,0 +1,2 @@
+include README.md LICENSE CITATION.cff pyproject.toml
+recursive-include src/paara_scanner/data *.csv *.json

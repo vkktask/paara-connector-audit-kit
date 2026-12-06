@@ -4,14 +4,51 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "paara-scanner"
-version = "0.1.0"
-description = "PAARA seven-factor connector risk scanner"
+version = "0.1.1"
+description = "PAARA seven-factor connector risk scanner — score AI/MCP connectors (F1-F7) from their public documentation, with banded lower/upper scores."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
+authors = [
+    { name = "Vivek Kumar", email = "vkktaskusa@gmail.com" },
+]
+keywords = [
+    "ai-governance",
+    "mcp",
+    "model-context-protocol",
+    "connector-audit",
+    "risk-assessment",
+    "paara",
+    "dpia",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/vkktask/paara-connector-audit-kit"
+Repository = "https://github.com/vkktask/paara-connector-audit-kit"
+"Methodology paper (SSRN)" = "https://doi.org/10.2139/ssrn.6784078"
+"Archived dataset (Zenodo)" = "https://doi.org/10.5281/zenodo.24325766"
 
 [project.scripts]
 paara-scanner = "paara_scanner.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+# The bundled 13-connector dataset must ship inside the wheel/sdist:
+# `paara-scanner audit` and `paara-scanner check` read it by default.
+[tool.setuptools.package-data]
+paara_scanner = ["data/*.csv", "data/*.json"]
