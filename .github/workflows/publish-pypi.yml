@@ -6,7 +6,7 @@ on:
     paths:
       - ".github/workflows/publish-pypi.yml"
       - "distribution/publish-trigger.txt"
-  workflow_dispatch:
+    workflow_dispatch:
 
 jobs:
   publish-scanner:
@@ -29,7 +29,7 @@ jobs:
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist/
-
+          skip-existing: true
   publish-mcp:
     name: Publish paara-connector-audit (MCP server)
     environment: pypi-mcp
@@ -50,3 +50,4 @@ jobs:
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist-mcp/
+          skip-existing: true
