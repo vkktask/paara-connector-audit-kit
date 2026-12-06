@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24325766.svg)](https://doi.org/10.5281/zenodo.24325766)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24325766.svg)](https://doi.org/10.5281/zenodo.24325766) [![M8ven Score](https://m8ven.ai/badge/mcp/vkktask/paara-connector-audit-kit)](https://m8ven.ai/mcp/vkktask/paara-connector-audit-kit?s=readme)
 # PAARA — Connector Audit Kit
 
 An open, practitioner toolkit for auditing AI connectors before they are enabled in an enterprise.
