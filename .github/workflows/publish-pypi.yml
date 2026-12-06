@@ -1,0 +1,52 @@
+name: Publish to PyPI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish-pypi.yml"
+      - "distribution/publish-trigger.txt"
+  workflow_dispatch:
+
+jobs:
+  publish-scanner:
+    name: Publish paara-scanner
+    environment: pypi-scanner
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build scanner distributions
+        run: |
+          python -m pip install --upgrade build
+          python -m build
+      - name: Publish paara-scanner to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/
+
+  publish-mcp:
+    name: Publish paara-connector-audit (MCP server)
+    environment: pypi-mcp
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build MCP server distributions
+        run: |
+          python -m pip install --upgrade build
+          PYTHON=python bash distribution/mcp-server-packaging/build_mcp_package.sh
+      - name: Publish paara-connector-audit to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist-mcp/
