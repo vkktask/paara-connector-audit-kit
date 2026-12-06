@@ -81,6 +81,13 @@ No uv? Use pip instead: `pip install paara-connector-audit`, then set `"command"
 
 Full server documentation: `mcp-server/README.md`. Protocol and scoring tests: `mcp-server/test_paara_mcp_server.py` (26 checks, all passing).
 
+
+### Try it on Glama
+
+PAARA Connector Audit is listed on Glama: [https://glama.ai/mcp/servers/vkktask/paara-connector-audit-kit](https://glama.ai/mcp/servers/vkktask/paara-connector-audit-kit)
+
+On Glama you can browse the server's tools, check its quality score, and test the server online using the MCP Inspector.
+
 **PAARA** (Privacy-Aware AI Risk Architecture) treats the **connector** — OAuth / API permissions, Model Context Protocol (MCP) servers, and retrieval pipelines — as the unit of governance, and scores it with an explicit, reproducible rule set that yields a deployment decision.
 
 - **Author:** Vivek Kumar — Senior Vice President, Global Head of AI Governance and Data Protection, Cogniify.ai; Independent Peer Reviewer / Subject Matter Expert
