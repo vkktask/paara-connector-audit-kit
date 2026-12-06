@@ -37,7 +37,7 @@ classifiers = [
 Homepage = "https://github.com/vkktask/paara-connector-audit-kit"
 Repository = "https://github.com/vkktask/paara-connector-audit-kit"
 "Methodology paper (SSRN)" = "https://doi.org/10.2139/ssrn.6784078"
-"Archived kit and dataset (Zenodo)" = "https://doi.org/10.5281/zenodo.24325766"
+"Archived dataset (Zenodo)" = "https://doi.org/10.5281/zenodo.24325766"
 
 [project.scripts]
 paara-connector-audit = "paara_connector_audit.server:main"
