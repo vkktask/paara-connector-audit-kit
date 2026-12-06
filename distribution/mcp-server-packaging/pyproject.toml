@@ -1,0 +1,49 @@
+# Packaging template for the PAARA Connector Audit MCP server.
+# build_mcp_package.sh copies this file into the staging tree; do not
+# run a build from this directory directly.
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paara-connector-audit"
+version = "1.2.2"
+description = "PAARA Connector Audit MCP server (stdio, stdlib only) — score AI/MCP connectors on seven risk factors (F1-F7) and look up the published 13-connector audit."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Vivek Kumar", email = "vkktaskusa@gmail.com" },
+]
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "ai-governance",
+    "connector-audit",
+    "risk-assessment",
+    "paara",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/vkktask/paara-connector-audit-kit"
+Repository = "https://github.com/vkktask/paara-connector-audit-kit"
+"Methodology paper (SSRN)" = "https://doi.org/10.2139/ssrn.6784078"
+"Archived kit and dataset (Zenodo)" = "https://doi.org/10.5281/zenodo.24325766"
+
+[project.scripts]
+paara-connector-audit = "paara_connector_audit.server:main"
+
+[tool.setuptools.packages.find]
+include = ["paara_connector_audit*"]
+
+[tool.setuptools.package-data]
+paara_connector_audit = ["data/*.csv"]
