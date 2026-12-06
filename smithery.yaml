@@ -1,0 +1,11 @@
+# Smithery configuration for the PAARA Connector Audit MCP server.
+# The server is published on PyPI as paara-connector-audit and runs over stdio.
+startCommand:
+  type: stdio
+  commandFunction: |-
+    (config) => ({
+      command: 'uvx',
+      args: ['paara-connector-audit'],
+      env: {}
+    })
+  exampleConfig: {}

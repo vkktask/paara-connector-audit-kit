@@ -46,11 +46,44 @@ Client configuration (Claude Desktop / generic MCP clients):
 }
 ```
 
+### Add it to your MCP client (installed from PyPI, no clone needed)
+
+The server is published on the [Official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.vkktask/paara-connector-audit` and on PyPI as `paara-connector-audit`. With [uv](https://docs.astral.sh/uv/) installed, any MCP client can run it with one command: `uvx paara-connector-audit`.
+
+Claude Desktop, Cursor and Cline (`claude_desktop_config.json` / `.cursor/mcp.json` / Cline MCP settings):
+
+```json
+{
+  "mcpServers": {
+    "paara-connector-audit": {
+      "command": "uvx",
+      "args": ["paara-connector-audit"]
+    }
+  }
+}
+```
+
+VS Code (`.vscode/mcp.json`):
+
+```json
+{
+  "servers": {
+    "paara-connector-audit": {
+      "command": "uvx",
+      "args": ["paara-connector-audit"],
+      "type": "stdio"
+    }
+  }
+}
+```
+
+No uv? Use pip instead: `pip install paara-connector-audit`, then set `"command": "paara-connector-audit"` with `"args": []` in the same blocks.
+
 Full server documentation: `mcp-server/README.md`. Protocol and scoring tests: `mcp-server/test_paara_mcp_server.py` (26 checks, all passing).
 
 **PAARA** (Privacy-Aware AI Risk Architecture) treats the **connector** — OAuth / API permissions, Model Context Protocol (MCP) servers, and retrieval pipelines — as the unit of governance, and scores it with an explicit, reproducible rule set that yields a deployment decision.
 
-- **Author:** Vivek Kumar — Independent professional (AI Governance & Data Privacy, Cyber GRC); Independent Peer Reviewer / Subject Matter Expert
+- **Author:** Vivek Kumar — Senior Vice President, Global Head of AI Governance and Data Protection, Cogniify.ai; Independent Peer Reviewer / Subject Matter Expert
 - **Website:** https://www.vivekkumar.tech/
 - **Google Scholar:** https://scholar.google.com/citations?user=xRSOuTkAAAAJ
 - **Methodology paper (SSRN):** https://doi.org/10.2139/ssrn.6784078 — Kumar, V., "Privacy-Aware AI Risk Architecture (PAARA)", SSRN, posted 28 May 2026
