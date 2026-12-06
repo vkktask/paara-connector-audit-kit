@@ -3,6 +3,22 @@
 
 An open, practitioner toolkit for auditing AI connectors before they are enabled in an enterprise.
 
+## Install from PyPI
+
+```bash
+pip install paara-scanner
+
+paara-scanner audit     # score the bundled 13-connector dataset
+paara-scanner check     # validate the dataset vs the published audit
+paara-scanner score --name "Slack MCP" --factors YNNNYYY --restricted
+```
+
+The PAARA audit is also available as an MCP server:
+
+```bash
+pip install paara-connector-audit   # or: uvx paara-connector-audit
+```
+
 ## MCP Server
 
 PAARA ships a working MCP (Model Context Protocol) server: a stdlib-only Python implementation over stdio (hand-rolled JSON-RPC, no SDK dependency) at `mcp-server/paara_mcp_server.py`. It implements `initialize`, `ping`, `tools/list` and `tools/call`, and exposes three MCP tools:
