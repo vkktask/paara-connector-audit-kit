@@ -518,7 +518,13 @@ TOOLS = [
             "\"F6\": \"Y\", \"F7\": \"Y\"} scores Critical/Critical; adding "
             "\"restricted\": true gives a restricted band of High/High."
         ),
-        "annotations": {"title": "Score a connector (read-only)", **READ_ONLY_ANNOTATIONS},
+        "annotations": {
+            "title": "Score a connector (read-only)",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -620,7 +626,13 @@ TOOLS = [
             "YNNNYYY, default band Critical/Critical and restricted band "
             "High/High."
         ),
-        "annotations": {"title": "Look up an audited connector (read-only)", **READ_ONLY_ANNOTATIONS},
+        "annotations": {
+            "title": "Look up an audited connector (read-only)",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -698,7 +710,13 @@ TOOLS = [
             "Filesystem with code string UNUUYNY and default band "
             "High to Critical."
         ),
-        "annotations": {"title": "List audited connectors (read-only)", **READ_ONLY_ANNOTATIONS},
+        "annotations": {
+            "title": "List audited connectors (read-only)",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {},
