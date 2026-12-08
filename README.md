@@ -19,6 +19,17 @@ The PAARA audit is also available as an MCP server:
 pip install paara-connector-audit   # or: uvx paara-connector-audit
 ```
 
+## Run a pilot
+
+PAARA improves when practitioners run it on their own connectors. If you review AI or MCP connectors in your work, you can run a pilot in about an hour:
+
+1. Install the kit (`uvx paara-connector-audit`, or clone this repo).
+2. Pick one connector you are actually deciding on.
+3. Follow the one-page protocol in [PILOT_PROTOCOL.md](PILOT_PROTOCOL.md): code it from its public documentation, record the band, and note what the result changed in your decision.
+4. Publish your write-up wherever you normally write (your blog, your org's engineering notes, a post), and open an issue here linking it.
+
+Published pilot write-ups are listed in the adoption log and cited in the follow-up research. Questions: open an issue.
+
 ## MCP Server
 
 PAARA ships a working MCP (Model Context Protocol) server: a stdlib-only Python implementation over stdio (hand-rolled JSON-RPC, no SDK dependency) at `mcp-server/paara_mcp_server.py`. It implements `initialize`, `ping`, `tools/list` and `tools/call`, and exposes three MCP tools:
