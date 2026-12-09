@@ -30,6 +30,12 @@ PAARA improves when practitioners run it on their own connectors. If you review 
 
 Published pilot write-ups are listed in the adoption log and cited in the follow-up research. Questions: open an issue.
 
+## Independent assessments
+
+Practitioners who have applied PAARA to their own cases and published the results under their own names:
+
+- **Keiko Kawabata (Le Fleuve)** — a desktop AI agent environment assessed from the user's side, on a generalised configuration where no explicit user grant existed. Critical at both bounds; F4 (Logging) and F5 (Prompt-injection exposure) coded U. Published on Medium, 10 December 2026: https://medium.com/@irisprotocol2026/applying-paara-to-a-desktop-ai-agent-environment-created-without-a-user-grant-e2238fed241c
+
 ## MCP Server
 
 PAARA ships a working MCP (Model Context Protocol) server: a stdlib-only Python implementation over stdio (hand-rolled JSON-RPC, no SDK dependency) at `mcp-server/paara_mcp_server.py`. It implements `initialize`, `ping`, `tools/list` and `tools/call`, and exposes three MCP tools:
