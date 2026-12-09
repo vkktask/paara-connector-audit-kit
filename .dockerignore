@@ -1,0 +1,4 @@
+# The image is built from the published PyPI package, so the build
+# context needs almost nothing; keep it minimal and reproducible.
+*
+!Dockerfile
