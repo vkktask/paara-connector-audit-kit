@@ -30,6 +30,10 @@ PAARA improves when practitioners run it on their own connectors. If you review 
 
 Published pilot write-ups are listed in the adoption log and cited in the follow-up research. Questions: open an issue.
 
+### Published pilot write-ups
+
+- **Keiko Kawabata (Le Fleuve), 9 Dec 2026** — applied PAARA 1.2.3 to a generalized desktop AI agent environment created without a user grant; assessed Critical at both bounds; decision recorded: this class of environment should not be approved until explicit grant, least-privilege scoping, user-readable logs and revocation are demonstrated. [Read the write-up](https://medium.com/@irisprotocol2026/applying-paara-to-a-desktop-ai-agent-environment-created-without-a-user-grant-e2238fed241c)
+
 ## Independent assessments
 
 Practitioners who have applied PAARA to their own cases and published the results under their own names:
