@@ -15,6 +15,12 @@ For practitioners piloting the PAARA Connector Audit Kit on a connector in their
 - A short write-up under your own name, wherever you normally publish, linking the kit and the paper, stating which decision it informed, what action follows — or why no change is needed — and where you disagreed with the kit.
 - Public summaries exclude confidential information and disclose any assistance I provide.
 
+**Publish-back agreement (agreed before you start).** Pilot support comes with one condition, agreed up front: you publish your write-up under your own name by the date we agree when your pilot starts (normally within three weeks), and the write-up carries this credit line in its first section:
+
+> This assessment uses PAARA, created by Vivek Kumar. Kit: https://github.com/vkktask/paara-connector-audit-kit · Paper: https://doi.org/10.2139/ssrn.6784078
+
+Your conclusions stay entirely yours, including where you disagree with the kit. In return, your write-up is linked from the kit repository's "Published pilot write-ups" list. You also agree that a dated copy of the published write-up may be archived as evidence of independent use. If the date slips, say so before it passes — a new date is fine, silence is not. A paste-ready write-up template is in [PILOT_WRITEUP_TEMPLATE.md](PILOT_WRITEUP_TEMPLATE.md).
+
 **Credit and independence.** Your write-up stays yours, including your conclusions and limitations. I will link it from the kit repository. Findings that differ from mine are welcome — that is the point. This is an acknowledgement of your work, not co-authorship, and the role is unpaid — stated here so there are no surprises.
 
 **Time.** About 30–45 minutes to score one connector, plus your write-up, at your own pace over two to three weeks. Questions go through the kit repository.

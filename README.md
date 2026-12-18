@@ -32,13 +32,12 @@ Published pilot write-ups are listed in the adoption log and cited in the follow
 
 ### Published pilot write-ups
 
-- **Keiko Kawabata (Le Fleuve), 9 Dec 2026** — applied PAARA 1.2.3 to a generalized desktop AI agent environment created without a user grant; assessed Critical at both bounds; decision recorded: this class of environment should not be approved until explicit grant, least-privilege scoping, user-readable logs and revocation are demonstrated. [Read the write-up](https://medium.com/@irisprotocol2026/applying-paara-to-a-desktop-ai-agent-environment-created-without-a-user-grant-e2238fed241c)
+Independent practitioners who ran PAARA on a connector they assess and published the result under their own names:
 
-## Independent assessments
-
-Practitioners who have applied PAARA to their own cases and published the results under their own names:
-
-- **Keiko Kawabata (Le Fleuve)** — a desktop AI agent environment assessed from the user's side, on a generalised configuration where no explicit user grant existed. Critical at both bounds; F4 (Logging) and F5 (Prompt-injection exposure) coded U. Published on Medium, 10 December 2026: https://medium.com/@irisprotocol2026/applying-paara-to-a-desktop-ai-agent-environment-created-without-a-user-grant-e2238fed241c
+- **John D. Fowler, 17 Dec 2026** — ran PAARA 1.2.3 on his own public MCP scorer; Moderate (NNYNNNN), approve with conditions; the server stays public with the conditions written down, and the audit's fixes shipped the same day. [Read the write-up](https://johndfowler.com/blog/paara-pilot/)
+- **duolaAmengweb3, 15 Dec 2026** — ran PAARA 1.2.3 on Chrome DevTools MCP, a connector outside the original 13; Critical at both bounds; deferred approving the default persistent-profile setup. [Read the write-up](https://github.com/duolaAmengweb3/paara-pilot-chrome-devtools-mcp)
+- **Christian Lamas, 11 Dec 2026** — paired PAARA 1.2.3 with static code checks on MCP Git, Fetch and Filesystem; Fetch moved to Conditional Approval, Git stayed Defer, Filesystem Restricted confirmed. [Read the write-up](https://ai.lounge.ai/p/docs-vs-code-pairing-paara-s-connector-audit-kit-with-static-dec-11-2026)
+- **Keiko Kawabata (Le Fleuve), 9 Dec 2026** — applied PAARA 1.2.3 to a generalized desktop AI agent environment created without a user grant; Critical at both bounds; this class of environment should not be approved until explicit grant, least-privilege scoping, user-readable logs and revocation are demonstrated. [Read the write-up](https://medium.com/@irisprotocol2026/applying-paara-to-a-desktop-ai-agent-environment-created-without-a-user-grant-e2238fed241c)
 
 ## MCP Server
 
